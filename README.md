@@ -14,7 +14,7 @@
 
 This repo is the public home for Gameglow users. It has the user guide, bug reports and feature requests.
 
-Gameglow is an Android app. The app is free. Pro is a one time purchase of 2.49. It has no ads and no account, and nothing leaves the phone. The app source is not in this repo. Gameglow is not on Google Play yet.
+Gameglow is an Android app. The app is free. Pro is a one time purchase of 2.49. Insider is an optional subscription of 0.99 a month that adds Keep closed. It has no ads and no account, and nothing about you leaves the phone. The app source is not in this repo. The store lists the app as No Lag Cache Pro: Gameglow.
 
 ## Quick start
 
