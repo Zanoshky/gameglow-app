@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixes · Gameglow user guide</title>
+<meta name="description" content="Fixes for Gameglow problems: pairing, wireless debugging prompts, lost connection, Game Mode, the meter, Do Not Disturb, crashes, Pro and refunds.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Fixes · Gameglow user guide">
+<meta property="og:description" content="Fixes for Gameglow problems: pairing, wireless debugging prompts, lost connection, Game Mode, the meter, Do Not Disturb, crashes, Pro and refunds.">
+<meta property="og:image" content="img/icon.svg">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="32" height="32"><span>Gameglow</span></a>
+  <nav aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="runbook.html" aria-current="page">fixes</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+<div class="eyebrow">fixes</div>
+<h1>Fixes</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">If something goes wrong, find the symptom, the cause and what to tap.</p>
+
+<nav class="toc" aria-label="On this page"><ul><li><a href="#f-pair">Pairing fails</a></li><li><a href="#f-allow">Android asks "Allow wireless debugging on this network?"</a></li><li><a href="#f-restart">Connection lost after a restart</a></li><li><a href="#f-gm">Game Mode is not offered for a game</a></li><li><a href="#f-meter">The meter is not showing</a></li><li><a href="#f-dnd">Do Not Disturb access</a></li><li><a href="#f-crash">Settings were not put back after a crash</a></li><li><a href="#f-pro">Pro is not unlocked</a></li><li><a href="#f-refund">Refund</a></li></ul></nav>
+<section class="card" id="f-pair" aria-labelledby="f-pair-h"><h2 id="f-pair-h">Pairing fails</h2>
+<p>The pairing code is not accepted, or the notification does not appear.</p><ul class="dots"><li>Type the code in the Gameglow notification. Do not type it in a box on a page.</li><li>Stay in the Wireless debugging screen. Do not close it before you type.</li><li>The code is good for a short time only. Tap <b>Pair with code</b> again for a new one.</li><li>Check that the phone is on Wi-Fi. Turn Wi-Fi off and on, then try again.</li><li>Allow notifications for Gameglow in Android settings.</li></ul>
+</section>
+<section class="card" id="f-allow" aria-labelledby="f-allow-h"><h2 id="f-allow-h">Android asks "Allow wireless debugging on this network?"</h2>
+<p>Android asks this for each new Wi-Fi network.</p><ul class="dots"><li>Tap <b>Always allow on this network</b> and then <b>Allow</b>.</li><li>On a new network, Android asks again. This is an Android rule.</li></ul>
+</section>
+<section class="card" id="f-restart" aria-labelledby="f-restart-h"><h2 id="f-restart-h">Connection lost after a restart</h2>
+<p>Android turns wireless debugging off when the phone restarts, or when Wi-Fi changes.</p><ul class="dots"><li>Open Gameglow. Open Settings, Connection. Pair again, or turn wireless debugging on in Developer options.</li><li>Turn on <b>Turn wireless debugging back on</b> in Connection. Gameglow then asks you to grant one special permission through the connection. After that it turns the setting back on after a restart.</li><li>Android 10 and 11: run <code>adb tcpip 5555</code> from a PC again.</li></ul>
+</section>
+<section class="card" id="f-gm" aria-labelledby="f-gm-h"><h2 id="f-gm-h">Game Mode is not offered for a game</h2>
+<p>Android Game Mode works only for games that support it.</p><ul class="dots"><li>Gameglow shows Game Mode for a game only if Android offers it. If it is missing, the game has no Game Mode support.</li><li>Check that you are on Android 12 or newer. Older versions have less support.</li><li>The other settings of the profile still work.</li></ul>
+</section>
+<section class="card" id="f-meter" aria-labelledby="f-meter-h"><h2 id="f-meter-h">The meter is not showing</h2>
+<ul class="dots"><li>Open Settings, Live meter. Check that the meter is on. The mini meter is free; the standard and full meter need Pro.</li><li>Check the overlay permission: Android settings, Apps, Gameglow, Display over other apps.</li><li>Check that a session runs. The notification must be on screen.</li><li>FPS and slow frames need the connection. Ping works without it.</li><li>Some games block overlays. Then Gameglow shows the numbers in the notification and in the report.</li></ul>
+</section>
+<section class="card" id="f-dnd" aria-labelledby="f-dnd-h"><h2 id="f-dnd-h">Do Not Disturb access</h2>
+<p>Gameglow needs Do Not Disturb access to turn it on.</p><ul class="dots"><li>Open Settings, Games, Do Not Disturb. Tap <b>Allow</b>. Android opens its page.</li><li>Turn on Gameglow in the list.</li><li>Gameglow puts Do Not Disturb back to its old state when the session ends. If you do not want this, remove the access in the same Android page.</li></ul>
+</section>
+<section class="card" id="f-crash" aria-labelledby="f-crash-h"><h2 id="f-crash-h">Settings were not put back after a crash</h2>
+<p>If the app crashes or the phone restarts during a session, the undo runs at the next start.</p><ul class="dots"><li>Open Gameglow. It checks for a session that did not end and puts the settings back. The report lists them.</li><li>If Do Not Disturb is still on, turn it off in Quick Settings.</li><li>If a game still has an FPS cap or a Game Mode you did not want, open Gameglow, then the profile, and turn it off. Or change it in Android settings.</li><li>Send a bug report if the undo did not run.</li></ul>
+</section>
+<section class="card" id="f-pro" aria-labelledby="f-pro-h"><h2 id="f-pro-h">Pro is not unlocked</h2>
+<ul class="dots"><li>Open Settings, Pro. Tap <b>Restore purchase</b>.</li><li>Use the same Google account that paid. Check Play Store, Payments and subscriptions, Budget and history.</li><li>Check your internet connection. Google Play must be up to date.</li><li>If it still fails, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> with the order number.</li></ul>
+</section>
+<section class="card" id="f-refund" aria-labelledby="f-refund-h"><h2 id="f-refund-h">Refund</h2>
+<p>Refunds follow the Google Play refund policy.</p><ul class="dots"><li>Open Google Play, your order history, and ask for a refund.</li><li>Or write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> with the order number.</li></ul>
+</section>
+
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.gameglow">Google Play</a></li>
+    <li><a href="changelog.html">What is new</a></li>
+    <li><a href="guide.html">Guide</a></li>
+    <li><a href="runbook.html">Fixes</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="https://github.com/Zanoshky/gameglow-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/gameglow-app/blob/main/LICENSE">License</a></li>
+    <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
+  </ul>
+  <p>CC BY 4.0 covers the guide text and images. The Gameglow app is proprietary. Marko Zanoski made it. Gameglow is not affiliated with Google, Samsung or any game maker.</p>
+</footer>
+</div>
+</body>
+</html>

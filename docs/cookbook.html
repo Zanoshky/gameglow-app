@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cookbook · Gameglow user guide</title>
+<meta name="description" content="Short recipes for Gameglow: pair, make a profile, find what fills your Wi-Fi, trim caches, turn on the meter and read a report.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Cookbook · Gameglow user guide">
+<meta property="og:description" content="Short recipes for Gameglow: pair, make a profile, find what fills your Wi-Fi, trim caches, turn on the meter and read a report.">
+<meta property="og:image" content="img/icon.svg">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="32" height="32"><span>Gameglow</span></a>
+  <nav aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html">guide</a></li><li><a href="cookbook.html" aria-current="page">cookbook</a></li><li><a href="runbook.html">fixes</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+<div class="eyebrow">cookbook</div>
+<h1>Cookbook</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">These recipes are short. Each takes a few taps. Each path uses the names that the screen shows.</p>
+
+<nav class="toc" aria-label="On this page"><ul><li><a href="#r-pair">Pair on this phone</a></li><li><a href="#r-profile">Make a profile</a></li><li><a href="#r-wifi">Find what fills your Wi-Fi</a></li><li><a href="#r-trim">Trim caches</a></li><li><a href="#r-meter">Turn on the mini meter</a></li><li><a href="#r-report">Read a session report</a></li></ul></nav>
+<section class="card" id="r-pair" aria-labelledby="r-pair-h"><h2 id="r-pair-h">Pair on this phone</h2>
+<ol class="steps"><li>Open Settings, Connection, <b>Pair on this phone</b>.</li><li>Turn on Developer options: Android settings, About phone, tap Build number 7 times.</li><li>Join a Wi-Fi network. It does not need internet.</li><li>Open Wireless debugging in Developer options. Tap <b>Pair with code</b>.</li><li>Type the 6 digits into the Gameglow notification. Do not type them in a box on a page.</li></ol><p>On Android 10 and 11, run <code>adb tcpip 5555</code> from a PC once after each restart. Then tap <b>Connect on this phone</b>.</p>
+</section>
+<section class="card" id="r-profile" aria-labelledby="r-profile-h"><h2 id="r-profile-h">Make a profile</h2>
+<ol class="steps"><li>Open <b>Play</b>. Tap a game.</li><li>Tap <b>Profile</b>.</li><li>Pick the apps to close. Pick the apps to pause on the network.</li><li>Turn on what you want: Do Not Disturb, Game Mode, FPS cap, meter.</li><li>Tap <b>Save</b>. Tap <b>Start</b> to play.</li></ol>
+</section>
+<section class="card" id="r-wifi" aria-labelledby="r-wifi-h"><h2 id="r-wifi-h">Find what fills your Wi-Fi</h2>
+<ol class="steps"><li>Open <b>Network</b>.</li><li>Tap <b>Ping under load</b>. Gameglow runs the test twice: idle and with a full link.</li><li>If the ping under load is much higher, read the list of apps that use the network now.</li><li>Tap <b>Pause</b> on the ones you do not need while you play.</li><li>Run the test again. Check the Wi-Fi band. If you are on 2.4 GHz and 5 GHz is in reach, move to it.</li></ol>
+</section>
+<section class="card" id="r-trim" aria-labelledby="r-trim-h"><h2 id="r-trim-h">Trim caches</h2>
+<ol class="steps"><li>Open <b>Clean</b>, then <b>Storage</b>.</li><li>Allow Usage access if Gameglow asks. This is optional. Without it, cache sizes do not show.</li><li>Pick the apps. Tap <b>Trim</b>.</li><li>Read the space before and after. A cache can grow again.</li></ol>
+</section>
+<section class="card" id="r-meter" aria-labelledby="r-meter-h"><h2 id="r-meter-h">Turn on the mini meter</h2>
+<ol class="steps"><li>Open Settings, Live meter.</li><li>Pick <b>Mini meter</b>.</li><li>Tap <b>Allow</b>. Android opens a Settings page. Allow Gameglow to display over other apps.</li><li>Come back. Start a game. Drag the pill to a corner.</li></ol><p>The live meter is a Pro feature.</p>
+</section>
+<section class="card" id="r-report" aria-labelledby="r-report-h"><h2 id="r-report-h">Read a session report</h2>
+<ol class="steps"><li>Tap <b>Stop</b> in the notification, or in the app. The report opens.</li><li>Look at the first row. Each row shows the number before, the number after and the change. A grey tag says the number is the same.</li><li>Open <b>Came back</b>. These are the apps that Android started again.</li><li>Open <b>Put back</b>. This is the list of settings that Gameglow undid.</li></ol>
+</section>
+
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.gameglow">Google Play</a></li>
+    <li><a href="changelog.html">What is new</a></li>
+    <li><a href="guide.html">Guide</a></li>
+    <li><a href="runbook.html">Fixes</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="https://github.com/Zanoshky/gameglow-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/gameglow-app/blob/main/LICENSE">License</a></li>
+    <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
+  </ul>
+  <p>CC BY 4.0 covers the guide text and images. The Gameglow app is proprietary. Marko Zanoski made it. Gameglow is not affiliated with Google, Samsung or any game maker.</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide · Gameglow user guide</title>
+<meta name="description" content="How Gameglow works screen by screen: first run, Play, game profiles, session report, meter, Network, Clean and Settings.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Guide · Gameglow user guide">
+<meta property="og:description" content="How Gameglow works screen by screen: first run, Play, game profiles, session report, meter, Network, Clean and Settings.">
+<meta property="og:image" content="img/icon.svg">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="32" height="32"><span>Gameglow</span></a>
+  <nav aria-label="Guide pages"><ul><li><a href="index.html">home</a></li><li><a href="guide.html" aria-current="page">guide</a></li><li><a href="cookbook.html">cookbook</a></li><li><a href="runbook.html">fixes</a></li><li><a href="faq.html">faq</a></li><li><a href="report.html">report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+<div class="eyebrow">guide</div>
+<h1>Guide</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">This page tells you all that Gameglow does. It follows the order of the screens in the app.</p>
+
+<nav class="toc" aria-label="On this page"><ul><li><a href="#what">What it does</a></li><li><a href="#need">Before you start</a></li><li><a href="#first">First run</a></li><li><a href="#play">Play</a></li><li><a href="#session">Session and report</a></li><li><a href="#meter">Mini meter and standard meter</a></li><li><a href="#network">Network</a></li><li><a href="#clean">Clean</a></li><li><a href="#settings">Settings</a></li><li><a href="#safety">Safety</a></li></ul></nav>
+<section class="card" id="what" aria-labelledby="what-h"><h2 id="what-h">What it does</h2>
+<p>Gameglow checks the phone before you play. It shows which apps hold RAM and use your network, how warm the phone runs and whether your Wi-Fi is on a crowded band. You pick what to close or pause. When you stop, Gameglow puts every setting back and shows the numbers.</p><p>The app has three tabs at the bottom: <b>Play</b>, <b>Network</b> and <b>Clean</b>. Settings opens from the top.</p><p class="small">This guide is for version 1.0.</p>
+</section>
+<section class="card" id="need" aria-labelledby="need-h"><h2 id="need-h">Before you start</h2>
+<ul class="dots"><li>You must have Android 10 or newer.</li><li>The tests work without a connection. The actions need a connection: closing apps, Game Mode, the FPS cap and frame numbers.</li><li>On Android 12 and newer, you need a Wi-Fi network to pair. The network does not need internet. You do not need a PC.</li><li>On Android 10 and 11, you must run <code>adb tcpip 5555</code> from a PC one time after each restart. Gameglow cannot pair by itself on these versions.</li><li>Shizuku and root also work if you already use them.</li></ul>
+</section>
+<section class="card" id="first" aria-labelledby="first-h"><h2 id="first-h">First run</h2>
+<p>The first screen is honest. It says what Gameglow does and what no app can do. Then it asks how to connect.</p><ol class="steps"><li><b>Read the first screen.</b> It lists what Gameglow measures and what it changes.</li><li><b>Pick a connection.</b> <b>Pair on this phone</b> is the default. Pick <b>Shizuku</b> or <b>Root</b> if you use them. Pick <b>Skip</b> to use the tests only.</li><li><b>Pair.</b> Turn on Developer options. Join a Wi-Fi network. Open Wireless debugging. Tap <b>Pair with code</b>. Type the 6 digits into the Gameglow notification.</li><li><b>Give access when asked.</b> Each special access has its own screen and its own reason. All are optional. You can say no and the tests still work.</li></ol><p>Without a connection, every test still works. Only the actions need the connection.</p>
+</section>
+<section class="card" id="play" aria-labelledby="play-h"><h2 id="play-h">Play</h2>
+<p>Play is the home tab. It opens with a verdict for the game you play most: what can slow it right now. Each finding has one key, for example <b>Pause</b> or <b>Close</b>.</p><h3>Game profiles</h3><p>A game profile holds what happens when you start a game:</p><ul class="dots"><li>close the apps you picked</li><li>pause the network of the apps you picked</li><li>turn on Do Not Disturb</li><li>turn on Android Game Mode, where the game supports it</li><li>set an FPS cap, to keep heat down</li><li>show the meter</li></ul><p>Pick a game from the list on Play. Tap <b>Profile</b>. Change what you want. Gameglow shows exactly which settings the profile changes. Profiles that start by themselves are a Pro feature. A free profile starts when you tap <b>Start</b>.</p><p>Gameglow shows only the games it finds on your phone. Some games do not offer Game Mode. Then Gameglow shows that and leaves the setting alone.</p>
+</section>
+<section class="card" id="session" aria-labelledby="session-h"><h2 id="session-h">Session and report</h2>
+<p>A session starts when you start a game from Gameglow. It ends when you tap <b>Stop</b> in the notification or in the app. While it runs, Gameglow shows a notification, because Android needs one for a long task.</p><h3>The report</h3><p>After the session, the report shows:</p><ul class="dots"><li>launch time</li><li>slow frames</li><li>free RAM before, right after and one minute later</li><li>ping and ping under load</li><li>heat</li><li>the apps that came back, because Android started them again</li><li>the list of settings that Gameglow put back</li></ul><p>The report compares these numbers with your last session without Gameglow. If a step gave no gain, the report says so. Saved history of reports is a Pro feature. The last report is free.</p>
+</section>
+<section class="card" id="meter" aria-labelledby="meter-h"><h2 id="meter-h">Mini meter and standard meter</h2>
+<p>The meter draws over your game. It needs the overlay permission. Gameglow asks only if you turn the meter on, and the grant is a Settings page you open yourself.</p><h3>Mini meter</h3><p>A small pill in a corner. It shows ping and FPS. A dot is green while all is fine. When ping jumps, the pill turns amber. It says why, if the cause is on this phone: an upload, an update or a stream. Tap it to see jitter, loss, slow frames and heat. There is a key to pause the cause. Drag it anywhere. Ping needs no connection. FPS and slow frames come through the connection.</p><h3>Standard meter</h3><p>The larger card with the same numbers in rows: ping, jitter, loss, FPS, slow frames, free RAM and heat. Pick the one you like in Settings, Live meter. The meter is a Pro feature.</p>
+</section>
+<section class="card" id="network" aria-labelledby="network-h"><h2 id="network-h">Network</h2>
+<p>The Network tab measures. It does not change your network.</p><ul class="dots"><li><b>Ping, jitter and loss.</b> Gameglow sends 50 probes a second to public servers in each game region. A slow probe can read Wi-Fi power save and not the network, so Gameglow sends many.</li><li><b>Ping under load.</b> The same test while the link is full. Most lag spikes at home come from another app that fills the link: a photo backup, an update or a stream on another phone. Gameglow shows which apps on this phone use the network now. You can pause them for the session.</li><li><b>Wi-Fi.</b> The band (2.4, 5 or 6 GHz), the signal and the link speed of the network you use. Gameglow tells you if you are on the crowded band and a better band is in reach. It does not scan other networks and it needs no location permission.</li></ul><p>Gameglow does not shorten the way to the game server. No app can.</p>
+</section>
+<section class="card" id="clean" aria-labelledby="clean-h"><h2 id="clean-h">Clean</h2>
+<h3>Memory</h3><p>Android keeps recent apps ready in RAM on purpose. This is how it works. Google says that no app can make a phone faster by clearing them, and since Android 14 apps cannot try. So Memory shows what the RAM really holds, which apps run in the background and how often Android closed your game while you were away. You close the apps you pick. Gameglow shows the free RAM right after and one minute later. Android may start some of them again. Gameglow lists those.</p><h3>Storage</h3><p>Storage shows the app caches and their size. Tap <b>Trim</b> to clear them. Gameglow shows the space before and after. A cache comes back when the app needs it. Cache sizes need Usage access, which is optional.</p>
+</section>
+<section class="card" id="settings" aria-labelledby="settings-h"><h2 id="settings-h">Settings</h2>
+<p>Settings opens from the top of the app. The pages follow this order:</p><dl class="keys"><dt>Look</dt><dd>Light, Dark or Black. Phone text size follows Android up to 200%.</dd><dt>Language</dt><dd>The language of the app.</dd><dt>Connection</dt><dd>Pair on this phone, Shizuku, Root or not connected. The page shows which one is active. A switch can turn wireless debugging back on after a restart.</dd><dt>Games</dt><dd>The games Gameglow lists, their profiles and the apps in each close list.</dd><dt>Live meter</dt><dd>Mini or standard meter, the corner, the size and which numbers show.</dd><dt>Notifications</dt><dd>The session notification, the spike alert and the report note.</dd><dt>Widgets and tiles</dt><dd>Previews that you can pin, the Quick Settings tile with an Add key and a note about the launcher.</dd><dt>Pro</dt><dd>The one time purchase and what it adds. Restore purchase is here.</dd><dt>Privacy</dt><dd>What Gameglow keeps on the phone, and a key to delete it.</dd><dt>Help</dt><dd>Links to this guide, the fixes page and the bug report page.</dd><dt>About</dt><dd>The app version, the licenses and the contact address.</dd></dl>
+</section>
+<section class="card" id="safety" aria-labelledby="safety-h"><h2 id="safety-h">Safety</h2>
+<ul class="dots"><li>Gameglow changes a setting only when you choose it, and it lists every change.</li><li>Every setting it changed goes back when the session ends. If the phone restarts or the app crashes during a session, the undo runs at the next start.</li><li>It closes and pauses only the apps you pick. It never picks an app by itself.</li><li>It never touches system apps that your phone needs.</li><li>Gameglow makes no promise of better ping or frame rate. It shows the numbers, and the numbers can show no gain.</li></ul>
+</section>
+
+</main>
+<footer>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=com.zanoshky.gameglow">Google Play</a></li>
+    <li><a href="changelog.html">What is new</a></li>
+    <li><a href="guide.html">Guide</a></li>
+    <li><a href="runbook.html">Fixes</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="https://github.com/Zanoshky/gameglow-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/gameglow-app/blob/main/LICENSE">License</a></li>
+    <li><a href="mailto:support@zanoski.com">support@zanoski.com</a></li>
+  </ul>
+  <p>CC BY 4.0 covers the guide text and images. The Gameglow app is proprietary. Marko Zanoski made it. Gameglow is not affiliated with Google, Samsung or any game maker.</p>
+</footer>
+</div>
+</body>
+</html>
